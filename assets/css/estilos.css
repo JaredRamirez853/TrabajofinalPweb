@@ -1,0 +1,104 @@
+html, body {
+    height: 100%;
+    margin: 0;
+}
+
+body {
+    display: flex;
+    flex-direction: column;
+    background-color: #f8f9fa;
+}
+
+main {
+    flex: 1;
+}
+
+h1, h2, h3 {
+    color: #212529;
+}
+
+.table th, .table td {
+    vertical-align: middle;
+}
+
+.card {
+    border-radius: 10px;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.navbar-brand img {
+    object-fit: contain;
+    border-radius: 6px;
+}
+
+.tarjeta-libro {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border-radius: 14px;
+}
+
+.tarjeta-libro:hover {
+    transform: translateY(-4px);
+}
+
+.card-title {
+    min-height: 48px;
+}
+
+.hero-inicio {
+    background: linear-gradient(135deg, #ffffff, #eef3f8);
+    border-radius: 18px;
+}
+
+footer {
+    margin-top: auto;
+}
+
+.tarjeta-libro a {
+    position: relative;
+    z-index: 2;
+}
+
+.autor-item:last-child {
+    border-bottom: none !important;
+    margin-bottom: 0 !important;
+    padding-bottom: 0 !important;
+}
+
+.card {
+    border-radius: 16px;
+}
+
+.badge {
+    font-weight: 500;
+}
+
+.form-control,
+textarea {
+    border-radius: 10px;
+}
+
+.btn {
+    border-radius: 10px;
+}
+
+.card-header {
+    border-top-left-radius: 16px !important;
+    border-top-right-radius: 16px !important;
+}
+
+.navbar .nav-link.active {
+    font-weight: 700;
+    color: #ffffff !important;
+    border-bottom: 2px solid #ffffff;
+}
+
+.table a {
+    font-weight: 500;
+}
+
+.table a:hover {
+    text-decoration: underline !important;
+}
